@@ -6,7 +6,7 @@ Appen är en webbapp som installeras på hemskärmen via Safari. Den fungerar ut
 
 ## Installera på iPhone
 
-1. Öppna `https://sbconsult.github.io/repept/` i **Safari**
+1. Öppna `https://sbconsult.github.io/recept/` i **Safari**
 2. Tryck på Dela-knappen och välj **Lägg till på hemskärmen**
 3. Öppna appen från hemskärmen, inte från Safari. Safari och hemskärmsappen sparar recept var för sig
 
