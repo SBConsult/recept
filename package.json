@@ -1,0 +1,10 @@
+{
+  "name": "receptsamlaren",
+  "version": "1.0.0",
+  "description": "Receptsamlaren: samla recept från Instagram och dela dem snyggt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
